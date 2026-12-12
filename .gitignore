@@ -1,1 +1,5 @@
 .DS_Store
+# generated at install time on the device
+system/
+# build output
+*.zip
